@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Azeez ❤️</title>
+
+    <!-- Romantic Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2 class="title">Sana ❤️ Azeez</h2>
+
+        <!-- Step 1 -->
+        <div id="step1" class="step active">
+            <img src="us1.jpg" class="msg-img">
+            <p class="romantic-text">
+                I was thinking about us…  
+                how destiny gently pulled us together,  
+                and how you became my safest place.
+            </p>
+            <button onclick="next(2)">Stay with me 💗</button>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="step2" class="step">
+            <img src="us2.jpg" class="msg-img">
+            <p class="romantic-text">
+                Your smile calms my storms,  
+                your arms feel like home,and loving you feels effortless.
+            </p>
+            <button onclick="next(3)">My heart 🤍</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div id="step3" class="step">
+            <img src="us3.jpg" class="msg-img">
+            <p class="romantic-text">
+                And now… a tiny heartbeat grows inside me.  
+                A love we created together.    
+                
+                I can already see you as the most beautiful papa 💕
+            </p>
+            <button onclick="showFinal()">Forever begins 💍</button>
+        </div>
+    </div>
+</div>
+
+<!-- FINAL SCREEN -->
+<div id="final">
+    <div class="final-box">
+        <h2 class="final-title">Forever & Always</h2>
+
+        <img src="us.jpg" class="final-photo">
+
+        <div class="love-text">
+            Love you forever, my love 😘
+        </div>
+
+        <div class="loading">
+            Papa loading<span class="dots"></span> 👶💖
+        </div>
+
+        <p class="final-note">
+            From husband to papa,  
+            from us to our little miracle.
+        </p>
+
+        <p class="signature">
+            Yours forever,<br>
+            <strong>sana❤️</strong>
+        </p>
+    </div>
+</div>
+<audio id="music" loop>
+    <source src ="song.mpeg" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

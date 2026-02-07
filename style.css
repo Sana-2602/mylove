@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(135deg,#f857a6,#ff5858);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+    color:#fff;
+    font-family:'Playfair Display', serif;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    padding:20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    border-radius:26px;
+    padding:30px 22px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.35);
+}
+
+.title{
+    font-family:'Brush Script MT',cursive;
+    font-size:42px;
+    margin-bottom:18px;
+}
+
+.step{
+    display:none;
+    animation:fade 1.2s ease;
+}
+
+.step.active{
+    display:block;
+}
+
+.msg-img{
+    width:85%;
+    max-width:260px;
+    border-radius:20px;
+    margin:18px auto;
+    box-shadow:0 18px 40px rgba(0,0,0,0.4);
+}
+
+.romantic-text{
+    font-size:19px;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+button{
+    background: linear-gradient(135deg,#fff,#ffe6ec);
+    color:#c2185b;
+    border:none;
+    padding:13px 28px;
+    border-radius:35px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(18px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* FINAL SCREEN */
+#final{
+    position:fixed;
+    inset:0;
+    background: linear-gradient(180deg,#b24592,#f15f79);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:10;
+}
+
+.final-title{
+    font-family:'Great Vibes', cursive;
+    font-size:44px;
+}
+
+.final-box{
+    padding:25px;
+}
+
+.final-photo{
+    width:85%;
+    max-width:300px;
+    border-radius:28px;
+    margin:22px auto;
+    box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+.love-text{
+    font-family:'Great Vibes', cursive;
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.loading{
+    font-size:18px;
+    font-weight:600;
+}
+
+.final-note{
+    font-size:18px;
+    margin-top:12px;
+}
+
+.signature{
+    margin-top:14px;
+    font-size:18px;
+}
+
+/* dots */
+.dots::after{
+    content:'';
+    animation:dots 1.5s infinite;
+}
+
+@keyframes dots{
+    0%{content:'';}
+    33%{content:'.';}
+    66%{content:'..';}
+    100%{content:'...';}
+}
+
+/* HEART RAIN */
+.heart{
+    position:fixed;
+    top:-20px;
+    font-size:22px;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
